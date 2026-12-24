@@ -1,0 +1,19 @@
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+
+.DS_Store
+Thumbs.db
+
+*.log
+.env
+
+# Generated model and reports
+models/*.joblib
+reports/*.csv
+reports/figures/*.png
